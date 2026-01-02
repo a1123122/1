@@ -1,0 +1,5 @@
+{
+  "name": "Chinese Text Image Generator",
+  "description": "A high-end image generation tool specifically optimized for creating graphics with Chinese text like '隨機出貨'. Powered by Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
